@@ -12,7 +12,7 @@
 - 💻 Focused on Web Development using **MERN Stack**  
 - 🌱 Currently improving my **DSA skills** and working on personal projects  
 - 📫 Email: [akmkhushimehra02@gmail.com](mailto:akmkhushimehra02@gmail.com)  
-- 📄 [View My Resume]((https://drive.google.com/file/d/1D_qESwKO9Cxd-eOMosr4yt6rNptl_TXs/view)?usp=drive_link)
+- 📄 [View My Resume](https://drive.google.com/file/d/1D_qESwKO9Cxd-eOMosr4yt6rNptl_TXs/view)
 
 ---
 
